@@ -1,7 +1,5 @@
 # Design System
 
-<!-- impeccable:design-schema 1 -->
-
 The system the Vise Transcoder interface is built from. It is an **Operate**
 surface: a working tool where an operator watches media move through a pipeline.
 Predictability, density, reachability and readable technical data come before
