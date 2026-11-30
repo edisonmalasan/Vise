@@ -132,14 +132,6 @@ If the working tree is dirty or Git operations are blocked, resolve safely witho
 
 ---
 
-## Autonomous Orchestration Mode
+## Orchestration Mode
 
-_Activate only when the user explicitly requests autonomous roadmap execution._
-
-1. **Orchestrator:** Read `docs/CONTEXT.md` and `docs/ROADMAP.md`, select the next eligible task, manage Git operations, and verify completion.
-2. **Subagent:** Spawn **one implementation-and-testing subagent** per task when supported. Otherwise, perform the work directly.
-3. **Execution:** Create branch → Implement → Test → Commit → Push → Merge → Update roadmap. (REPEAT with next task)
-4. **Continuity:** Automatically proceed to the next eligible roadmap task. **Do not stop after one feature or merge.**
-5. **Blockers:** Attempt safe recovery. Pause only for unresolved errors, missing requirements, permissions, required approvals, or unsafe operations. Continue independent tasks when possible.
-6. **Completion:** Stop when all authorized tasks are finished, remaining tasks are deferred or blocked, or the user stops execution.
-7. **Knowledge:** Update relevant documentation, preserve reusable lessons in Obsidian, and refresh Graphify after significant changes.
+1. **Orchestrator:** Follow .agent-kit workflow
