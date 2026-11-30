@@ -9,6 +9,26 @@
 - **Current progress:** `main` contains the merged integration branches and a reconciled roadmap. Platform installers and optional DVD/Blu-ray support remain pending.
 - **Worker architecture:** the desktop shell never runs the pipeline in-process. `crates/vise-worker` serves a token-authenticated loopback JSON API; `crates/vise-ipc` holds the shared contract, the client, the process supervisor (start, handshake, crash restart), and the portable-mode switch that can disable process isolation.
 
+<!-- vise-model-override:start -->
+## Model routing (this repo)
+
+This section overrides the global Agent-kit routing (`~/Desktop/Agent-kit/local/MODELS.md`) for this repository only. Every role uses the same model; there are no pools and no fallback.
+
+| Layer | Job | Model | Effort | Provider | Runs on |
+| --- | --- | --- | --- | --- | --- |
+| Advisor | Hard choices, architecture, stuck > 2 tries | `hy4-flash-free` | `high` | `opencode` | Child thread, OpenCode |
+| Lead | Talks to you, plans, routes, small edits | `hy4-flash-free` | `high` | `opencode` | User's thread, OpenCode |
+| Implementation | Features, fixes, multi-file changes | `hy4-flash-free` | `high` | `opencode` | Child thread, OpenCode |
+| Bulk | Boilerplate, tests, mass edits | `hy4-flash-free` | `high` | `opencode` | Child thread, OpenCode |
+| Researcher | Exploration, docs/web lookup, codebase scan | `hy4-flash-free` | `high` | `opencode` | Child thread, OpenCode |
+| Auditor | Fresh-context review (high-stakes work only, async) | `hy4-flash-free` | `high` | `opencode` | Child thread, OpenCode, fresh context |
+| Image | App icons, logos, illustrations, mascots | `hy4-flash-free` | `high` | `opencode` | Child thread, OpenCode |
+
+- Lead effort: planning `high`, default `high`.
+- Machine-readable copy: `.agent-kit/local/routing.json`; keep both in sync.
+- OpenCode selects its own session model from its config. This section governs role routing when agents read these instructions.
+<!-- vise-model-override:end -->
+
 ## Source of Truth
 
 **Read only the documentation relevant to the task. Do not assume—verify.**
