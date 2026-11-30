@@ -37,7 +37,7 @@ Target parity: reference transcoder architecture at version 1.11.2 and its user-
 
 ## Implementation Notes
 
-- UI-facing work, especially in Group 4 and related preset/settings flows, should use the available design skills: `apple-design` for interaction motion, gestures, sheets, momentum, typography, and reduced-motion behavior; `impeccable` for UI structure, forms, onboarding, empty/error states, accessibility, and polish.
+- UI-facing work, especially in Group 4 and related preset/settings flows, should use the installed design skills: `emil-design-eng` for component polish and interaction decisions; `break-ui` for stress-testing fields, lists and dialogs with worst-case media paths and titles; `apple-design` for physical motion, gestures and reduced-motion behavior; `animate` and `review-animations` for building and checking motion; `design-taste-frontend` for public-facing pages. These replace the earlier `impeccable` skill, which is no longer installed.
 - These skills are implementation aids, not product milestones or roadmap checkboxes.
 
 ---
